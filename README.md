@@ -104,6 +104,17 @@ Credentials never touch the code: docker-compose injects `SNOWFLAKE_*` env vars 
 2. **RAG** (`ai/rag_chat.py`) — *chat with your reviews.* Embeds reviews, retrieves the most similar ones for a question, and generates an answer grounded in real reviews (with sources).
 3. **Text-to-SQL** (`ai/text_to_sql.py`) — *chat with your warehouse.* The LLM gets the marts' schema, writes Snowflake SQL for an English question, and a SELECT-only guard validates it before running as `DBT_ROLE`.
 
+
+
+outputs 
+<img width="960" height="513" alt="pic1" src="https://github.com/user-attachments/assets/2e591ea4-8f7a-46f1-bba1-cf334ee04852" />
+<img width="960" height="521" alt="pic2" src="https://github.com/user-attachments/assets/b24b9650-c7f4-450e-ab3d-28ba50b57030" />
+<img width="959" height="516" alt="pic4" src="https://github.com/user-attachments/assets/451d4a6d-0c66-4437-a435-b153123e59fb" />
+<img width="960" height="518" alt="pic3" src="https://github.com/user-attachments/assets/eeb59e62-0b9a-444d-848b-427ba870d749" />
+
+
+
+
 ## Running it
 
 ```bash
@@ -121,11 +132,6 @@ cp example.env .env          # fill SNOWFLAKE_* , OPENAI_API_KEY, SAMPLE_N
 docker compose build && docker compose up -d
 # http://localhost:8080 → un-pause zomato_batch → Trigger
 
-outputs 
-<img width="960" height="513" alt="pic1" src="https://github.com/user-attachments/assets/2e591ea4-8f7a-46f1-bba1-cf334ee04852" />
-<img width="960" height="521" alt="pic2" src="https://github.com/user-attachments/assets/b24b9650-c7f4-450e-ab3d-28ba50b57030" />
-<img width="959" height="516" alt="pic4" src="https://github.com/user-attachments/assets/451d4a6d-0c66-4437-a435-b153123e59fb" />
-<img width="960" height="518" alt="pic3" src="https://github.com/user-attachments/assets/eeb59e62-0b9a-444d-848b-427ba870d749" />
 
 
 
